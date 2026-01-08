@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styleprojeto.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto 1</title>
+</head>
+
+<body>
+<nav>
+    <a href="projetos.html">Voltar</a>
+    <a href="index.html">Home</a>
+</nav>
+    <section class="projeto-detalhe">
+        <h1 class="titulo-pagina">Projeto 1 — Festa do Cavalo</h1>
+        <p class="descricao-pagina">Festa com varios Shows</p>
+
+        <!-- grade de galeria -->
+        <div class="galeria-grid">
+
+            <!-- Fotos --> 
+            <img src="img/evento1/IMG-20251208-WA0001.jpg" class="galeria-item" alt="">
+            <img src="img/evento1/IMG-20251208-WA0002.jpg" class="galeria-item" alt="">
+            <img src="img/evento1/IMG-20251208-WA0003.jpg" class="galeria-item" alt="">
+
+            <!-- Vídeos -->
+            <video controls class="galeria-item">
+                <source src="img/evento1/VID-20251208-WA0001.mp4" type="video/mp4">
+            </video>
+
+            <video controls class="galeria-item">
+                <source src="img/evento1/VID-20251208-WA0002.mp4" type="video/mp4">
+            </video>
+            <video controls class="galeria-item">
+                <source src="img/evento1/VID-20251208-WA0003.mp4" type="video/mp4">
+            </video>
+            <video controls class="galeria-item">
+                <source src="img/evento1/VID-20251208-WA0004.mp4" type="video/mp4">
+            </video>
+            <video controls class="galeria-item">
+                <source src="img/evento1/VID-20251208-WA0005.mp4" type="video/mp4">
+            </video>
+            <video controls class="galeria-item">
+                <source src="img/evento1/VID-20251208-WA0006.mp4" type="video/mp4">
+            </video>
+            <video controls class="galeria-item">
+                <source src="img/evento1/VID-20251208-WA0007.mp4" type="video/mp4">
+            </video>
+        </div>
+
+    </section>
+
+    <!-- modal fullscreen -->
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img id="modal-img">
+        <video id="modal-video" controls></video>
+    </div>
+
+    <script src="galeria.js"></script>
+
+</body>
+
+</html>

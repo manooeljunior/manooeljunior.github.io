@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Manoel Junior — Produtor Audiovisual</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header>
+        <div class="imgheader"><img src="manoel.jpg" alt=""></div>
+        <nav>
+            <h1>Manoel Junior</h1>
+            <br>
+            <h3>Produtor Audiovisual</h3>
+            <br>
+            <p class="tagline">Transformando ideias em histórias visuais</p>
+            <center>
+
+                <a href="https://www.instagram.com/manoeljunior_sp/"><i class="fa fa-instagram"></i>
+                    <h3>Instagram</h3>
+                </a>
+
+                <a href="https://wa.me/5511954470419?text=Olá!%20👋%0AVim%20pelo%20link%20e%20gostaria%20de%20um%20orçamento%20para%20serviços%20de%20produção%20audiovisual.%0APode%20me%20explicar%20como%20funciona?
+"><i class="fa fa-whatsapp"></i>
+                    <h3>Whatsapp</h3>
+                </a>
+            </center>
+
+
+        </nav>
+
+    </header>
+    <div class="banner">
+        <h1>Produtor Audiovisual</h1>
+        <h3>Dê play nos projetos abaixo para ver trabalhos recentes.</h3>
+    </div>
+    <section>
+        <div class="indice">
+            <div class="textoindice" onclick="mostrarConteudo(1, this)">
+                <h2>Projetos</h2>
+            </div>
+            <div class="textoindice" onclick="mostrarConteudo(2, this)">
+                <h2>Sobre</h2>
+            </div>
+            <div class="textoindice" onclick="mostrarConteudo(3, this)">
+                <h2>Contato</h2>
+            </div>
+        </div>
+        <center>
+            <div class="conteudo1">
+
+                <div class="cards">
+                    <a href="projetos.html">
+                        <article class="card">
+                            <div class="thumb"><img src="img/evento1/IMG-20251208-WA0001.jpg" alt="Projeto 1"></div>
+                            <h3>Projeto: Festa do Cavalo</h3>
+                            <p>Direção, filmagem e edição</p>
+                        </article>
+                    </a>
+
+                    <a class="btn1" href="projetos.html">Projetos</a>
+
+                </div>
+            </div>
+            <div class="conteudo2">
+                <div class="about">
+                    <div>
+                        <h3>Sobre Manoel</h3>
+                        <p>Sou um produtor audiovisual que tem como foco contar histórias visuais que comunicam a
+                            mensagem do cliente.
+                            Trabalho com filmagem e edição. Possuo experiência em
+                            projetos corporativos, eventos e conteúdo para redes sociais.</p>
+                        <div style="margin-top:12px" class="skills">
+                            <div class="skill">Filmagem</div>
+                            <div class="skill">Edição</div>
+                        </div>
+                    </div>
+                    <aside>
+                        <div style="text-align:center">
+                            <h4>Serviços</h4>
+                            <p style="color:var(--muted)">Filmagem • Edição • Pós-produção</p>
+                        </div>
+                        <div style="margin-top:18px;text-align:center">
+                            <a class="btn" href="manooeljunioroficial@gmail.com ">Contratar</a>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+            <div class="conteudo3">
+                <div class="contact-box">
+                    <div>
+                        <h3>Contato</h3>
+                        <p style="color:var(--muted)">Vamos conversar sobre seu projeto? Envie uma mensagem no WhatsApp
+                            ou siga no Instagram.</p>
+                        <div style="margin-top:12px" class="socials">
+                            <a class="watts" href="https://wa.me/5511999999999">WhatsApp</a>
+                            <a class="inst" href="https://instagram.com/seuusuario">Instagram</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </center>
+    </section>
+    <script>
+        function mostrarConteudo(num, elemento) {
+
+            // Esconde todas as áreas
+            document.querySelector('.conteudo1').style.display = 'none';
+            document.querySelector('.conteudo2').style.display = 'none';
+            document.querySelector('.conteudo3').style.display = 'none';
+
+            // Mostra somente a escolhida
+            document.querySelector('.conteudo' + num).style.display = 'block';
+
+            // Remove a classe ativo de todos os itens
+            document.querySelectorAll('.textoindice').forEach(item => {
+                item.classList.remove('ativo');
+            });
+
+            // Marca o item clicado
+            elemento.classList.add('ativo');
+        }
+    </script>
+
+</body>
+
+</html>
